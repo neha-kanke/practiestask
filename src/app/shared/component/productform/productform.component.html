@@ -1,0 +1,23 @@
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-6">
+            <form [formGroup]="productform" (ngSubmit)="onadduser()">
+               <div class="form-group">
+                <label for="pName">product Name</label>
+                <input type="text" class="form-control" formControlName="pName" id="pName" >
+               </div>
+               <div class="form-group">
+                <label for="pStatus">pStatus</label>
+                <input type="text" class="form-control"  formControlName="pStatus" id="pStatus" >
+               </div>
+               <div class="text-right">
+                <button class="btn btn-success" type="submit" *ngIf=" !iseditbtn" >Add product</button>
+                <button class="btn btn-outline-success" type="button" (click)="onupdatebtn()"  *ngIf="iseditbtn">update btn</button>
+               </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+

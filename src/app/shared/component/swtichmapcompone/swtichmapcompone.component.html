@@ -1,0 +1,35 @@
+
+
+<form #searchForm="ngForm">
+    <div><h3>search data</h3>
+        <input type="text" class="form-control form-control-lg" required name='searchForm' ngModel>
+        </div>
+        
+</form>
+
+<br>
+<div class="result" *ngIf="postdata.length>0">
+    <div class=" d-flex justify-content-between">
+        <h2>search results</h2>
+        <h3>{{serachcount}}search found</h3>
+    </div>
+
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>sr .no</th>
+                <th>title</th>
+                <th>content</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let post of postdata;index as i">
+                <td>{{i+1}}</td>
+                <td>{{post.title}}</td>
+                <td>{{post.body}}</td>
+            </tr>
+        </tbody>
+    
+       
+    </table>
+</div>

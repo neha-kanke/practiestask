@@ -1,0 +1,16 @@
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-4">
+            <button class="btn btn-info bt-4" [routerLink]="['/add-form']">Add the products</button> 
+            <ul class="list-group">
+                <li class="list-group-item" *ngFor="let pro of productaarr"  [routerLink]="['/products',pro.pId]">
+                {{pro.pName}} </li>
+            </ul>
+        </div>
+        <div class="col-md-8">
+            <router-outlet></router-outlet>
+
+        </div>
+    </div>
+</div>

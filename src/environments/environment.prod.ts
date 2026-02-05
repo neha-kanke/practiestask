@@ -1,3 +1,4 @@
 export const environment = {
-  production: true
+  production: true,
+  posturl:`https://jsonplaceholder.typicode.com`
 };
